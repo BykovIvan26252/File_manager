@@ -1,9 +1,9 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <dirent.h>
-#include <unistd.h>
-#include <signal.h>
+#include <stdio.h>    // Стандартный ввод-вывод: printf, fprintf, fopen, fclose, fgets, fread, sscanf, snprintf
+#include <stdlib.h>   // Управление памятью и преобразование типов: realloc, free, atoi
+#include <string.h>   // Работа со строками: strcmp, strncmp, strchr
+#include <dirent.h>   // Работа с директориями (чтение каталога /proc): opendir, readdir, closedir, struct dirent
+#include <unistd.h>   // Системные вызовы POSIX: sleep
+#include <signal.h>   // Обработка сигналов (перехват Ctrl+C): signal, SIGINT
 
 // Структура процесса
 typedef struct Process {
