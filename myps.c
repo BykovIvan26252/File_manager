@@ -190,7 +190,7 @@ int main(int argc, char const *argv[]) {
 				printf("%-7d %-7d %-2c %-10d %-20.20s %s\n", p.pid, p.parent, p.state, p.mem, p.name, p.name);
 				total_rss += p.mem;
 			}	
-			printf("Total RSS: %ld KiB\n", total_rss);
+			printf("Total RSS: %ld KiB\n", total_rss);	// Итоговая занятая оперативная память
 		} else {																									// Древовидный вывод
 			for (int i = 0; i < count; ++i) {
 				// Проверяем, есть ли родитель текущего процесса в общем списке
