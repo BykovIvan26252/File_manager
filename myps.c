@@ -2,7 +2,7 @@
 #include <stdlib.h>   // Управление памятью и преобразование типов: realloc, free, atoi
 #include <string.h>   // Работа со строками: strcmp, strncmp, strchr
 #include <dirent.h>   // Работа с директориями (чтение каталога /proc): opendir, readdir, closedir, struct dirent
-#include <unistd.h>   // Системные вызовы POSIX: sleep
+#include <unistd.h>   // Системные вызовы: sleep
 #include <signal.h>   // Обработка сигналов (перехват Ctrl+C): signal, SIGINT
 
 // Структура процесса
