@@ -17,7 +17,7 @@ int stop_flag = 0;
 void handle_sigint(int sig) { (void)sig; stop_flag = 1; }
 
 // Функция для вывода дерева процессов
-void print_tree(Process *p, int count, int parent_pid, const char *prefix) {
+void print_tree(Process *p, int count, int parent_pid, char *prefix) {
 	// Подсчет общего количества дочерних процессов у текущего родителя
 	int total_children = 0;
 	for (int i = 0; i < count; ++i) {
