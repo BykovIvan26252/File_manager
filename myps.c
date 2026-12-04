@@ -75,7 +75,7 @@ int main(int argc, char const *argv[]) {
 		if (strcmp(argv[i], "-s") == 0) {																			// Фильтр процессов по состояниям
 			states = argv[++i];
 		} else if (strcmp(argv[i], "-p") == 0) {																	// Показать один процесс по его PID
-			filter_pid = atoi(argv[++i]);		
+			filter_pid = atoi(argv[++i]);																			// atoi преобразует ascii-строку в число
 		} else if (strcmp(argv[i], "-t") == 0) {																	// Режим древесного вывода
 			tree_mode = 1;
 		} else if (strcmp(argv[i], "-w") == 0) {																	// Режим вывода в реальном времени
